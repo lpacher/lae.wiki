@@ -1,11 +1,9 @@
-**TODO list**
-
-**Hands-on labs**
+# Hands-on labs
 
 
-**Practicum**
+# Practicum
 
-**Practicum #? - delay line**
+### Practicum #9 - delay line
 
 * compare delay-offset with STA value
 
